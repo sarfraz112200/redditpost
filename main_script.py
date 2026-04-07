@@ -23,8 +23,8 @@ os.makedirs(OUTPUT_FOLDER, exist_ok=True)
 # ================= REDDIT =================
 
 reddit = praw.Reddit(
-    client_id="YOUR_CLIENT_ID",
-    client_secret="YOUR_SECRET",
+    client_id="TXGtGbNzrnt_rKPUn4RFXw",
+    client_secret="WVXN_ugcEcG0grEGEy9TMFsQDRYWag",
     user_agent="script:v1"
 )
 
